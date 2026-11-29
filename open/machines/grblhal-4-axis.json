@@ -1,0 +1,8 @@
+{
+  "name": "Any grblHAL board with a 4th axis",
+  "controller": "grblhal",
+  "rotary_letter": "A",
+  "rotary_along": "x",
+  "notes": "Confirm the rotary letter and travels against your own $ settings.",
+  "evidence": "experimental"
+}

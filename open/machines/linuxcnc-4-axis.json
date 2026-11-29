@@ -1,0 +1,8 @@
+{
+  "name": "LinuxCNC machine with a rotary",
+  "controller": "linuxcnc",
+  "rotary_letter": "A",
+  "rotary_along": "x",
+  "notes": "Travel and rotary letter come from your own INI file.",
+  "evidence": "experimental"
+}

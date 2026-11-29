@@ -1,0 +1,22 @@
+name: Add or fix a machine
+description: Your machine's numbers, so the next owner does not have to guess
+labels: [machine]
+body:
+  - type: input
+    id: machine
+    attributes: {label: Machine and model}
+    validations: {required: true}
+  - type: input
+    id: controller
+    attributes: {label: Controller and firmware version}
+    validations: {required: true}
+  - type: input
+    id: rotary
+    attributes: {label: "Rotary letter, and which axis it runs along"}
+  - type: textarea
+    id: numbers
+    attributes: {label: "Travels and limits, and where each number came from"}
+  - type: dropdown
+    id: evidence
+    attributes: {label: "Have you cut with it?", options: ["Not yet", "Air-cut only", "Yes, cut a part"]}
+    validations: {required: true}

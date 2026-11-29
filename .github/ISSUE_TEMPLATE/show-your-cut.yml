@@ -1,0 +1,17 @@
+name: Show what you cut
+description: Photos, wins and failures. All of it helps.
+labels: [show-and-tell]
+body:
+  - type: textarea
+    id: story
+    attributes: {label: "What did you make, on what machine?"}
+    validations: {required: true}
+  - type: textarea
+    id: stopped
+    attributes: {label: "What gave you trouble, or stopped you?"}
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: Sharing
+      options:
+        - label: Rev may show this on rotatocam.com with credit to me

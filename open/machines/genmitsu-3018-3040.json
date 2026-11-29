@@ -1,0 +1,20 @@
+{
+  "name": "Genmitsu 3018 / 3040 (stock, no rotary)",
+  "controller": "grbl",
+  "rotary_letter": null,
+  "rotary_along": null,
+  "x_travel_mm": [
+    0,
+    300
+  ],
+  "y_travel_mm": [
+    -90,
+    90
+  ],
+  "z_travel_mm": [
+    -45,
+    0
+  ],
+  "notes": "Stock GRBL is 3-axis. Good for flat and engraving work.",
+  "evidence": "experimental"
+}

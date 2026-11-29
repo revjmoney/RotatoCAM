@@ -1,0 +1,8 @@
+{
+  "name": "Mach3 / Mach4 machine with a rotary",
+  "controller": "mach3",
+  "rotary_letter": "A",
+  "rotary_along": "x",
+  "notes": "Axis directions and limits are whatever your Mach profile says.",
+  "evidence": "experimental"
+}

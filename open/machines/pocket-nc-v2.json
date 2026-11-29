@@ -1,0 +1,9 @@
+{
+  "name": "Pocket NC V2, used as a 4-axis rotary machine",
+  "controller": "pocketnc",
+  "rotary_letter": "B",
+  "rotary_along": "y",
+  "max_feed_mm_min": 1016,
+  "notes": "Home it and leave A at 0. B is the chuck and turns about the vertical Y axis. B is limited to +/-9999 degrees. Travels are left out: measure yours.",
+  "evidence": "experimental"
+}

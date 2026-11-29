@@ -1,4 +1,4 @@
-# CI: this repo holds docs and media only, so the job here is the private data guard.
+# CI: this repo holds docs, media and the MIT open shop, so the job here is the private data guard.
 name: CI
 
 on:

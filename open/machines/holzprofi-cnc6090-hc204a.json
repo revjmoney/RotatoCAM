@@ -1,0 +1,8 @@
+{
+  "name": "HolzProfi CNC6090 (HC-204A)",
+  "controller": "hc204a",
+  "rotary_letter": "A",
+  "rotary_along": "y",
+  "notes": "The rotary is mounted along Y, which is the setting most often missed. Metric only. Travels are left out: measure yours.",
+  "evidence": "experimental"
+}

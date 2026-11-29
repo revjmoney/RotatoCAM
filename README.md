@@ -36,6 +36,18 @@ guide, supported controllers, and RotatoCAM Pro.
   <sub>▶ Quick start: <a href="https://youtu.be/-k3qV4LQ3jc">STL to 4-Axis Rotary G-code in Minutes</a></sub>
 </p>
 
+## The open shop
+
+RotatoCAM is closed source. The shop around it is open, and you can help build it:
+
+- 🛠️ **[Machine profiles](open/machines)** and **[controller sheets](open/controllers)**: what your machine needs
+- 🧱 **[Sample parts](open/parts)** and **[job cards](open/jobs)**: something to cut this weekend
+- 🤖 **[Agent skills](open/skills)**: teach an AI agent to set up and prove out a job carefully
+
+Got a machine that is not listed? **[Add it](CONTRIBUTING.md)**. Cut something? **[Show us](https://github.com/revjmoney/RotatoCAM/issues/new?template=show-your-cut.yml)**.
+
+<sub>Everything in `open/` is MIT licensed. The RotatoCAM program, name and logo are not.</sub>
+
 ## Screenshots
 
 ### Pikachu rotary simulation

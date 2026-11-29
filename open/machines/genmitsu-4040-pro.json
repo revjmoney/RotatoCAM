@@ -1,0 +1,20 @@
+{
+  "name": "Genmitsu 4040-PRO with rotary kit",
+  "controller": "genmitsu",
+  "rotary_letter": "A",
+  "rotary_along": "x",
+  "x_travel_mm": [
+    0,
+    400
+  ],
+  "y_travel_mm": [
+    -200,
+    200
+  ],
+  "z_travel_mm": [
+    -110,
+    0
+  ],
+  "notes": "Needs the genmitsu controller. Plain grbl is 3-axis only and will refuse rotary work.",
+  "evidence": "experimental"
+}

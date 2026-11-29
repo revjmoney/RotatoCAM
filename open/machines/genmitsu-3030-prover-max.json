@@ -1,0 +1,20 @@
+{
+  "name": "Genmitsu 3030 PROVer MAX with rotary kit",
+  "controller": "genmitsu",
+  "rotary_letter": "A",
+  "rotary_along": "x",
+  "x_travel_mm": [
+    0,
+    300
+  ],
+  "y_travel_mm": [
+    -150,
+    150
+  ],
+  "z_travel_mm": [
+    -110,
+    0
+  ],
+  "notes": "Needs the genmitsu controller, same as the 4040-PRO.",
+  "evidence": "experimental"
+}
