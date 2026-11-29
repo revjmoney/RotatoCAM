@@ -1,0 +1,22 @@
+{
+  "name": "Makera Z1 with rotary module",
+  "controller": "makera_carvera",
+  "rotary_letter": "A",
+  "rotary_along": "x",
+  "x_travel_mm": [
+    0,
+    200
+  ],
+  "y_travel_mm": [
+    -100,
+    100
+  ],
+  "z_travel_mm": [
+    -130,
+    0
+  ],
+  "max_feed_mm_min": 4000,
+  "notes": "The rotary answers to A only. Programs are saved as .cnc. Confirm the travels against your own machine.",
+  "credit": "Figures contributed by Johannes S. Frank (ExaltedRaddix)",
+  "evidence": "experimental"
+}

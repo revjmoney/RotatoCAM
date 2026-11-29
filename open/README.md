@@ -8,6 +8,7 @@ agents. Take it, fix it, add your machine to it.
 |---|---|
 | [machines/](machines) | Machine profiles: travels, rotary letter, which controller to pick |
 | [controllers/](controllers) | Controller sheets: the facts a post has to respect |
+| [posts/](posts) | Post files to start your own from |
 | [parts/](parts) | Sample parts to load and practice on |
 | [jobs/](jobs) | Job cards: stock, holding, tools, and what to check |
 | [skills/](skills) | Skills that teach an AI agent to set up a job carefully |

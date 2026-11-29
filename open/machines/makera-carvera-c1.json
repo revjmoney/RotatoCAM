@@ -1,0 +1,22 @@
+{
+  "name": "Makera Carvera C1 with 4th axis",
+  "controller": "makera_carvera",
+  "rotary_letter": "A",
+  "rotary_along": "x",
+  "x_travel_mm": [
+    0,
+    360
+  ],
+  "y_travel_mm": [
+    -120,
+    120
+  ],
+  "z_travel_mm": [
+    -140,
+    0
+  ],
+  "max_feed_mm_min": 6000,
+  "notes": "The rotary answers to A only. Programs are saved as .cnc.",
+  "credit": "Figures contributed by Johannes S. Frank (ExaltedRaddix)",
+  "evidence": "experimental"
+}

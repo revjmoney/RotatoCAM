@@ -1,0 +1,22 @@
+{
+  "name": "Makera Carvera Air with 4th axis",
+  "controller": "makera_carvera",
+  "rotary_letter": "A",
+  "rotary_along": "x",
+  "x_travel_mm": [
+    0,
+    300
+  ],
+  "y_travel_mm": [
+    -100,
+    100
+  ],
+  "z_travel_mm": [
+    -130,
+    0
+  ],
+  "max_feed_mm_min": 4000,
+  "notes": "The rotary answers to A only. Programs are saved as .cnc.",
+  "credit": "Figures contributed by Johannes S. Frank (ExaltedRaddix)",
+  "evidence": "experimental"
+}

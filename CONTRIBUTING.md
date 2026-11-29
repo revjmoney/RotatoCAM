@@ -1,6 +1,6 @@
 # Contributing
 
-RotatoCAM itself is closed source, so there is no app code here. The [open shop](open) is where you
+RotatoCAM itself is closed source, so the program's source is not here. The [open shop](open) is where you
 can help, and you do not need to be a programmer.
 
 - **Add your machine.** Copy a file in `open/machines`, put in your numbers, open a pull request.

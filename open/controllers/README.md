@@ -14,7 +14,7 @@ Public facts about each control, for choosing the right one and for anyone writi
 | `rosettacnc` | RosettaCNC | Set in the control | Parentheses | M30 | RTCP must be off for RotatoCAM programs. F has to be given again after G93 or G94. |
 | `hc204a` | HC-204A | A, mounted along Y | Check the manual | M30 | No G93/G94, no G20/G21, no M06/M00 in its documented list. Metric only. |
 
-**Writing your own post.** RotatoCAM loads custom posts from its `posts` folder. Open that folder on
+**Writing your own post.** Start from one in [posts](../posts). RotatoCAM loads custom posts from its `posts` folder. Open that folder on
 your computer and read the `README.txt` the app puts there. Files in it run as code when the app
 starts, so only add posts you trust.
 

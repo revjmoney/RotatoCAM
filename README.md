@@ -40,7 +40,7 @@ guide, supported controllers, and RotatoCAM Pro.
 
 RotatoCAM is closed source. The shop around it is open, and you can help build it:
 
-- 🛠️ **[Machine profiles](open/machines)** and **[controller sheets](open/controllers)**: what your machine needs
+- 🛠️ **[Machine profiles](open/machines)** and **[controller sheets](open/controllers)** and **[posts](open/posts)**: what your machine needs
 - 🧱 **[Sample parts](open/parts)** and **[job cards](open/jobs)**: something to cut this weekend
 - 🤖 **[Agent skills](open/skills)**: teach an AI agent to set up and prove out a job carefully
 
